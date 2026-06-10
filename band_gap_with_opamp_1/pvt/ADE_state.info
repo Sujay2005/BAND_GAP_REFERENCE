@@ -1,0 +1,3 @@
+projectDir = '"~/simulation"
+designInfo = '("BAND_GAP_REFERENCE" "band_gap_with_opamp_1" "schematic" "spectre")
+descriptionText = "None"

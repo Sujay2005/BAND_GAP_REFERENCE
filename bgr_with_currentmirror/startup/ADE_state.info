@@ -1,0 +1,3 @@
+projectDir = '"~/simulation"
+designInfo = '("BAND_GAP_REFERENCE" "bgr_with_currentmirror" "schematic" "spectre")
+descriptionText = "None"
